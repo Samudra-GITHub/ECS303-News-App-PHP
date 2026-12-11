@@ -1,0 +1,5 @@
+# Never run scripts from uploads
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes

@@ -1,0 +1,4 @@
+# Apache only (the PHP built-in server ignores this file)
+Options -Indexes
+# Hide dot-files and dot-folders such as .gitignore and .claude
+RedirectMatch 404 "/\."
